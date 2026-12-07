@@ -1,0 +1,31 @@
+{
+  "_about": "Fictional sample data for 'Tidewater Supply Co.', a made-up B2B wholesaler. Every company, person and email here is invented. Dates are stored as day offsets from today so the data never goes stale.",
+  "customers": [
+    { "id": "cus_101", "name": "Harbor & Pine Bakery", "contact": "Mara Ellison", "email": "mara@harborpine.example.com", "plan": "Standard", "since": "2023-04-12" },
+    { "id": "cus_102", "name": "Bluefin Freight Co.", "contact": "Theo Marsh", "email": "accounts@bluefinfreight.example.com", "plan": "Enterprise", "since": "2021-09-03" },
+    { "id": "cus_103", "name": "Quillfeather Design Studio", "contact": "Priya Holt", "email": "priya@quillfeather.example.com", "plan": "Standard", "since": "2024-01-22" },
+    { "id": "cus_104", "name": "Saltmarsh Outdoor Gear", "contact": "Jonah Reyes", "email": "jonah@saltmarsh.example.com", "plan": "Starter", "since": "2024-06-30" },
+    { "id": "cus_105", "name": "Copperleaf Dental Group", "contact": "Dana Whitfield", "email": "billing@copperleaf.example.com", "plan": "Enterprise", "since": "2022-11-08" },
+    { "id": "cus_106", "name": "Northgate Coworking", "contact": "Sam Okafor", "email": "sam@northgatecowork.example.com", "plan": "Standard", "since": "2023-08-15" },
+    { "id": "cus_107", "name": "Little Fern Preschool", "contact": "Alba Moreno", "email": "office@littlefern.example.com", "plan": "Starter", "since": "2025-02-01" },
+    { "id": "cus_108", "name": "Ironwood Joinery", "contact": "Felix Brandt", "email": "felix@ironwoodjoinery.example.com", "plan": "Standard", "since": "2022-03-19" }
+  ],
+  "invoices": [
+    { "id": "INV-1001", "customer_id": "cus_101", "amount": 640.00,  "issued_days": -75, "due_days": -45, "status": "paid" },
+    { "id": "INV-1014", "customer_id": "cus_101", "amount": 1280.00, "issued_days": -48, "due_days": -18, "status": "open" },
+    { "id": "INV-1003", "customer_id": "cus_102", "amount": 4850.00, "issued_days": -62, "due_days": -32, "status": "failed", "payment_error": "card_declined", "last_attempt_days": -30 },
+    { "id": "INV-1004", "customer_id": "cus_102", "amount": 2600.00, "issued_days": -95, "due_days": -65, "status": "paid" },
+    { "id": "INV-1007", "customer_id": "cus_103", "amount": 2150.00, "issued_days": -39, "due_days": -9,  "status": "open" },
+    { "id": "INV-1009", "customer_id": "cus_104", "amount": 780.00,  "issued_days": -70, "due_days": -40, "status": "open" },
+    { "id": "INV-1005", "customer_id": "cus_105", "amount": 1900.00, "issued_days": -50, "due_days": -20, "status": "paid" },
+    { "id": "INV-1011", "customer_id": "cus_105", "amount": 3200.00, "issued_days": -18, "due_days": 12,  "status": "open" },
+    { "id": "INV-1012", "customer_id": "cus_106", "amount": 1450.00, "issued_days": -35, "due_days": -5,  "status": "failed", "payment_error": "insufficient_funds", "last_attempt_days": -4 },
+    { "id": "INV-1013", "customer_id": "cus_107", "amount": 420.00,  "issued_days": -33, "due_days": -3,  "status": "failed", "payment_error": "card_expired", "last_attempt_days": -2 },
+    { "id": "INV-1010", "customer_id": "cus_108", "amount": 1150.00, "issued_days": -40, "due_days": -10, "status": "paid" }
+  ],
+  "notes": [
+    { "id": "note_1", "customer_id": "cus_102", "text": "Theo mentioned they are switching corporate cards this quarter.", "author": "Ana (Sales)", "created_days": -41 },
+    { "id": "note_2", "customer_id": "cus_105", "text": "Renewal call booked for next month. Interested in the Enterprise add-on.", "author": "Ben (Success)", "created_days": -6 },
+    { "id": "note_3", "customer_id": "cus_101", "text": "Prefers email over phone.", "author": "Ana (Sales)", "created_days": -120 }
+  ]
+}

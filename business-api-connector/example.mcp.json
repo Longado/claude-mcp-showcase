@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "internal-api": {
+      "command": "node",
+      "args": ["server/dist/index.js"],
+      "env": {
+        "API_BASE_URL": "http://127.0.0.1:4010",
+        "API_TOKEN": "sample-token"
+      }
+    }
+  }
+}
